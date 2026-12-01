@@ -64,7 +64,8 @@ Describe your fixed game in numbered steps so a reader can follow along without 
 7. Optional: open "Developer Debug Info" to see the secret number, your attempts, score, and guess history, which is helpful for checking that the game behaves correctly.
 
 
-**Screenshot** *(optional)*: <!-- Insert a screenshot of your fixed, winning game here -->
+**Screenshot** *(optional)*: <img width="1728" height="1310" alt="image" src="https://github.com/user-attachments/assets/7bc84d46-c6f0-4cbd-be80-1f2b87dc10e3" />
+
 
 ## 🧪 Test Results
 
